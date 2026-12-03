@@ -1,0 +1,32 @@
+[
+  {
+    "key": "B3_sampling_log",
+    "model": "boost",
+    "leaves": 31,
+    "alpha": 1.0
+  },
+  {
+    "key": "B3_sampling_log",
+    "model": "boost",
+    "leaves": 31,
+    "alpha": 10.0
+  },
+  {
+    "key": "B3_sampling_log",
+    "model": "boost",
+    "leaves": 31,
+    "alpha": 1.0
+  },
+  {
+    "key": "B3_sampling_log",
+    "model": "boost",
+    "leaves": 31,
+    "alpha": 1.0
+  },
+  {
+    "key": "B3_sampling_log",
+    "model": "boost",
+    "leaves": 31,
+    "alpha": 1.0
+  }
+]

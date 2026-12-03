@@ -1,0 +1,12 @@
+{
+  "distance_availability_spearman": -0.4800740240523593,
+  "source_SC_strength_coverage_spearman": 0.2084852766877057,
+  "association_scope": "descriptive; no independent-edge p-values",
+  "sources_no_data": [
+    "L_V6A",
+    "R_V6A",
+    "R_PIT",
+    "R_7Am"
+  ],
+  "counts_are_recording_pairs_not_independent_pulses": true
+}

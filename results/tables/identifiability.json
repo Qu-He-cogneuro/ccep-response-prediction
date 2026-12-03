@@ -1,0 +1,14 @@
+{
+  "shape": [
+    84,
+    84
+  ],
+  "finite_off_diagonal": 3477,
+  "coverage": 0.4987091222030981,
+  "sources_with_any_response": 81,
+  "fully_observed_sources_offdiag": 0,
+  "distance_availability_spearman": null,
+  "distance_missingness_limitation": "Exported distances are response-masked; unavailable pairs lack independent distances. Cannot identify distance dependence of missingness from this export.",
+  "effective_independent_inputs": null,
+  "effective_independent_inputs_reason": "No subject/center membership in numerical CSV exports; matrix rank is not an independent-input count"
+}

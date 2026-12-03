@@ -1,0 +1,2654 @@
+[
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B0_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 1.4046318531036377
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B1_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 1.6987919807434082
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B2_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 2.528347969055176
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 2.8400230407714844
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 2.8949270248413086
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 2.6054279804229736
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 2.6514739990234375
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.04559588432312
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.653930902481079
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 2.1390480995178223
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.543107032775879
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.865675926208496
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 2.8901288509368896
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.844275951385498
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.6628873348236084
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.5751500129699707
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 2.753007173538208
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 4.889284133911133
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.479282855987549
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 3.196638822555542
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 4.158472061157227
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 2.8719451427459717
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.990049123764038
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 2.2030279636383057
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 4.082244157791138
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 4.637660980224609
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 4.4235451221466064
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.997253179550171
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 4.028489112854004
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 4.006548881530762
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 3.0360331535339355
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 5.191842079162598
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 4.946513891220093
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 4.809252023696899
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 5.516311168670654
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 5.403441905975342
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 4.784110069274902
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 5.2880449295043945
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 5.553466081619263
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 5.1108880043029785
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 5.5200111865997314
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 6.185978889465332
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 5.374672174453735
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 5.8436830043792725
+  },
+  {
+    "fold": 0,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 5.139055013656616
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B0_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 1.7806949615478516
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B1_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 1.9260778427124023
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B2_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 2.8667209148406982
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.2610387802124023
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.1766347885131836
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 3.0917649269104004
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 3.658061981201172
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 6.035653114318848
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 6.099283933639526
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 6.294849872589111
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.929135084152222
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.861969947814941
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.198395013809204
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 6.957610130310059
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.035239934921265
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 6.759750127792358
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 6.508977174758911
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.617810010910034
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.965667009353638
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.71911883354187
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 6.711461782455444
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 10.253376960754395
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.754954814910889
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 10.845004081726074
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 10.146531105041504
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 10.866184949874878
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.172842025756836
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 18.515351057052612
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.053476810455322
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.12966799736023
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 21.75049090385437
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.992318153381348
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 21.57841682434082
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.460402965545654
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 21.09650707244873
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.963468074798584
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 21.17217516899109
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 21.79450011253357
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 22.076772212982178
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 22.435811042785645
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.34769892692566
+  },
+  {
+    "fold": 1,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.232017040252686
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B0_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 4.473736047744751
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B1_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 6.119627952575684
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B2_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 8.301865339279175
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B2_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 4.8300251960754395
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 11.821069240570068
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 10.049593210220337
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 8.887123107910156
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.244524717330933
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 11.293408155441284
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.105390071868896
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 9.110292911529541
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.109850883483887
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 13.017130136489868
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 11.276971817016602
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.687279224395752
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 13.630082130432129
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 13.223228931427002
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 12.609003067016602
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.778157711029053
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 11.427489757537842
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 10.739123821258545
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.704764127731323
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 13.925984859466553
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 11.94994568824768
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 12.043653964996338
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 17.67694616317749
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.063148021697998
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 18.750886917114258
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 16.91923689842224
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 18.93186116218567
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.09362816810608
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 18.00276780128479
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.175074100494385
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.941781997680664
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 21.17765498161316
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.55787706375122
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.549636840820312
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.229694843292236
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.445735931396484
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 18.520552158355713
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.36768412590027
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 21.05639410018921
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 18.551923990249634
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.80892014503479
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.057916164398193
+  },
+  {
+    "fold": 2,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.285608053207397
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B0_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 3.7229058742523193
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B1_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 4.005349159240723
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B2_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 6.466602802276611
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.3143229484558105
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.0083019733428955
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 7.621477127075195
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.0861289501190186
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.401085138320923
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 7.395308971405029
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 7.077425241470337
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.923657894134521
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 10.431694746017456
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 10.577154159545898
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.686487197875977
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.468547105789185
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.185062170028687
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 7.510662078857422
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 8.750214338302612
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.297233819961548
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 9.969688177108765
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.328041076660156
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 8.808605194091797
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.211014032363892
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "1 inner fits did not converge",
+    "seconds": 8.114683151245117
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.141031265258789
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 14.533594846725464
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 14.957775115966797
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.709015846252441
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 13.484869003295898
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 11.374773979187012
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 12.568161010742188
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 16.490834951400757
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 15.623454093933105
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 15.42165493965149
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 14.490275859832764
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 16.216264963150024
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 14.694335222244263
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 15.31951093673706
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 15.424443006515503
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 15.577577114105225
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 15.226091146469116
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 14.882856845855713
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 16.448669910430908
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 15.086403131484985
+  },
+  {
+    "fold": 3,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 15.636464834213257
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B0_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 5.354918003082275
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B1_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 5.85202693939209
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B2_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 7.668452024459839
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.361753225326538
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 10.619259119033813
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 8.75069522857666
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 8.87845516204834
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 10.844030380249023
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 9.618503332138062
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 9.35069489479065
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.178986072540283
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.220997095108032
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.024209022521973
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 13.31586480140686
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.833639860153198
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 11.815346002578735
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.038440942764282
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.440645933151245
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.14670991897583
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 13.738432168960571
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 12.477538824081421
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 11.683109998703003
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 16.876143217086792
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.316885948181152
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 15.777878999710083
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 16.284360885620117
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 17.959654092788696
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 16.44535803794861
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_log",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 16.908265352249146
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 18.838802099227905
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 18.725106954574585
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 19.019268035888672
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.855009078979492
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.050437927246094
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.78269100189209
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_spline",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.391291856765747
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.725316762924194
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.608933210372925
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.001,
+      "l1_ratio": 0.1
+    },
+    "inner_mse": null,
+    "failure": "2 inner fits did not converge",
+    "seconds": 18.23696279525757
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 18.48111629486084
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 0.5
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.593414068222046
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 1e-05,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 19.55377721786499
+  },
+  {
+    "fold": 4,
+    "spec": {
+      "key": "B3_sampling_rbf",
+      "model": "elastic",
+      "alpha": 0.0001,
+      "l1_ratio": 1.0
+    },
+    "inner_mse": null,
+    "failure": "3 inner fits did not converge",
+    "seconds": 20.065064907073975
+  }
+]

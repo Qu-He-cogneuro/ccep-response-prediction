@@ -1,0 +1,22 @@
+{
+  "shape": [
+    22,
+    72
+  ],
+  "observed": 762,
+  "coverage": 0.4810606060606061,
+  "N_total_pair_recordings": 672529.0,
+  "implantations_per_pair_range": [
+    0.0,
+    119.0
+  ],
+  "probability_mask_matches_N50_I3": true,
+  "CI_semantics": "Agresti-Coull half-width, not two bounds; not cluster-robust",
+  "source_count_concentration_kish": 19.482996953333412,
+  "independent_input_count": null,
+  "reason": "Implantation counts lack identities; contacts/recordings are clustered",
+  "rank2_cv_gain": 0.0709513427000461,
+  "null_repetitions": 19,
+  "empirical_shuffle_tail_fraction": 0.05,
+  "tail_fraction_limitation": "Exploratory fixed-rank comparison; simple exchangeability null is not a spatially matched null"
+}

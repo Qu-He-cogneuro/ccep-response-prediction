@@ -1,0 +1,5 @@
+atlas,status,unmapped_labels,count_equal_pairs,total_coarse_pairs,max_count_difference,observed_coarse_probability_in_bounds,observed_coarse_probabilities,masked_fine_pair_recordings,exact_probability_transfer_identifiable
+Lausanne2008-60,"candidate mapping tested, not assumed",,3268,7056,547.0,1230,4875,8108.0,False
+Lausanne2008-125,"candidate mapping tested, not assumed",,2860,7056,1089.0,1838,4875,39071.0,False
+Lausanne2008-250,"candidate mapping tested, not assumed",,2681,7056,723.0,3117,4875,209750.0,False
+Lausanne2008-500,"candidate mapping tested, not assumed",,2448,7056,869.0,4337,4875,982050.0,False

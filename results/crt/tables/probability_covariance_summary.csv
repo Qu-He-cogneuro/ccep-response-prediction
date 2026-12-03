@@ -1,0 +1,6 @@
+outcome,fold,training_sources,supported_residuals,estimator,mean_residual_variance
+probability,0,284,41328,cross-fitted B3_sampling residuals; receiver centered; zero-imputed; row normalized; 10% diagonal shrinkage,0.022862183130233645
+probability,1,285,41511,cross-fitted B3_sampling residuals; receiver centered; zero-imputed; row normalized; 10% diagonal shrinkage,0.02271359795269098
+probability,2,285,41366,cross-fitted B3_sampling residuals; receiver centered; zero-imputed; row normalized; 10% diagonal shrinkage,0.021808729331648815
+probability,3,285,41699,cross-fitted B3_sampling residuals; receiver centered; zero-imputed; row normalized; 10% diagonal shrinkage,0.023270612407090586
+probability,4,285,41820,cross-fitted B3_sampling residuals; receiver centered; zero-imputed; row normalized; 10% diagonal shrinkage,0.02245715652370635

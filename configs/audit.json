@@ -1,0 +1,10 @@
+{
+  "seed": 20260914,
+  "age_group": "ages_15_100",
+  "atlas": "Lausanne2008-33",
+  "folds": 5,
+  "ranks": [0, 1, 2, 3, 5, 8],
+  "null_repetitions": 19,
+  "als_iterations": 40,
+  "scope": "Exploratory pilot; random-edge rank results are not evidence for unseen intervention prediction"
+}

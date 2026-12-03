@@ -1,0 +1,13 @@
+{
+  "n_evaluable_sources": 356,
+  "mean_site_baseline_mse": 0.03061733473152727,
+  "mean_site_augmented_mse": 0.02341406430119093,
+  "mean_site_mse_improvement": 0.007203270430336336,
+  "source_bootstrap_interval_descriptive": [
+    0.005670612131237327,
+    0.008692050416362996
+  ],
+  "interval_limitation": "Sources are spatially correlated and share patients; this interval is descriptive, not independent replication evidence",
+  "external_cohort_lockbox": false,
+  "network_groups": "spectral clusters of independent MICA FC; operational groups, not Yeo labels"
+}

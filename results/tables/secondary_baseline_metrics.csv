@@ -1,0 +1,21 @@
+response,scale,cv,fold,n_test,mse,r2,alpha,model
+amplitude,raw exported median,CV0_random_edges,0,4162,1.798546362542398,0.21808765264769558,0.001,full_communication
+amplitude,raw exported median,CV0_random_edges,1,4162,1.6684541948019138,0.23538587871107364,0.0001,full_communication
+amplitude,raw exported median,CV0_random_edges,2,4161,1.619751656578354,0.2331579983506047,0.001,full_communication
+amplitude,raw exported median,CV0_random_edges,3,4161,1.557431915918274,0.2748104688618196,0.0001,full_communication
+amplitude,raw exported median,CV0_random_edges,4,4161,3.294050836625835,0.1155076932110588,0.001,full_communication
+amplitude,raw exported median,CV2_unseen_stimulation_site,0,4324,1.737937252764045,0.2065823299297428,0.0001,full_communication
+amplitude,raw exported median,CV2_unseen_stimulation_site,1,4481,1.555179302366564,0.23769428609835064,0.0001,full_communication
+amplitude,raw exported median,CV2_unseen_stimulation_site,2,3737,3.1976653355217506,0.15554207706661738,0.001,full_communication
+amplitude,raw exported median,CV2_unseen_stimulation_site,3,4023,1.8929912332186025,0.2125365666744211,0.001,full_communication
+amplitude,raw exported median,CV2_unseen_stimulation_site,4,4242,1.7324577626214348,0.2192823538011649,0.001,full_communication
+peak_delay,raw exported median,CV0_random_edges,0,4162,702.5608285896715,0.31265298782392414,0.01,full_communication
+peak_delay,raw exported median,CV0_random_edges,1,4162,660.8383734637563,0.30671703004390827,0.1,full_communication
+peak_delay,raw exported median,CV0_random_edges,2,4161,699.7531334209128,0.29581215625449375,0.1,full_communication
+peak_delay,raw exported median,CV0_random_edges,3,4161,706.0649411444095,0.2912241940130256,0.01,full_communication
+peak_delay,raw exported median,CV0_random_edges,4,4161,685.8297530957757,0.28797048652795176,0.01,full_communication
+peak_delay,raw exported median,CV2_unseen_stimulation_site,0,4324,698.6088932333865,0.3104606728750017,0.01,full_communication
+peak_delay,raw exported median,CV2_unseen_stimulation_site,1,4481,689.3948411961134,0.3118149202067697,0.1,full_communication
+peak_delay,raw exported median,CV2_unseen_stimulation_site,2,3737,663.638215983136,0.2991625793401672,0.01,full_communication
+peak_delay,raw exported median,CV2_unseen_stimulation_site,3,4023,698.253642183567,0.3116620040743102,0.1,full_communication
+peak_delay,raw exported median,CV2_unseen_stimulation_site,4,4242,710.0581954431796,0.2482877231270526,0.1,full_communication

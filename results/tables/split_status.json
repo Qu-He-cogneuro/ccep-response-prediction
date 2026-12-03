@@ -1,0 +1,9 @@
+{
+  "CV0_random_edges": "materialized",
+  "CV1_unseen_receiver": "materialized",
+  "CV2_unseen_stimulation_site": "materialized",
+  "CV3_unseen_stimulation_network": "not created: no verified network map",
+  "CV4_unseen_source_target_network_pair": "not created: no verified network map",
+  "CV5_historical_release_lockbox": "not created: patient independence not verifiable",
+  "CV6_resolution_transfer": "not created: no event-level correspondence or counts"
+}

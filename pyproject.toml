@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "potent"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy==2.2.6", "scipy==1.15.3", "pandas==2.2.3", "scikit-learn==1.6.1", "matplotlib==3.10.3"]
+[project.optional-dependencies]
+audit = ["nibabel==5.3.2", "pymupdf==1.26.3", "pytest==8.3.5"]
+[tool.setuptools.packages.find]
+include = ["potent*"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

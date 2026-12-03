@@ -1,0 +1,1 @@
+{"seed":20260914,"folds":5,"bandwidths_mm":[10,30,60,100],"null_repetitions":19,"network_count":7,"response":"probability","release":"P_11_v2307","atlas":"MNI-HCP-MMP1","network_definition":"spectral clusters of independent MICA FC; operational groups, not Yeo labels"}

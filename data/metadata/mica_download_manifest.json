@@ -1,0 +1,1088 @@
+[
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC001/ses-01/anat/geo_dist/sub-HC001_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC001/ses-01/anat/geo_dist/sub-HC001_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "62f44e45bc1b472c764aa18212943d877c1b3ee5",
+    "sha256": "43e77afd15ddbc2d4d8e7011e6c289bd080c0de21bdfaf5109b3e0ac6e767ed8"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC001/ses-01/dwi/sub-HC001_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC001/ses-01/dwi/sub-HC001_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "d6a3505d0ad09312ab16254d9f1859d87eeb2bd2",
+    "sha256": "42673483e99995509cab4366c2e63ba169a277a9889c00d1dd1ffb084ca06209"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC001/ses-01/func/sub-HC001_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC001/ses-01/func/sub-HC001_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "51344fb6e5e10da9f0c8b0c9d9d5fb7fd4323dd1",
+    "sha256": "622124cd1984c39076021084b01318d6d71ad342081f07357ad71bcaf5c760b3"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC002/ses-01/anat/geo_dist/sub-HC002_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC002/ses-01/anat/geo_dist/sub-HC002_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "e1f15b6600982c6e6a7a8052f0a0ef88b63e76fa",
+    "sha256": "0fd0052a5b4e8a4b9398a6dc821f9a3cb9e8eec7a3f5470cae55807c060c465a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC002/ses-01/dwi/sub-HC002_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC002/ses-01/dwi/sub-HC002_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "97a7d2687224e0a8ca35067dc0b8318bc0df7fba",
+    "sha256": "e04ba69ffa93c2650e0dc4dba27c1bf5ba6de207af2159e2eba498e990b24ead"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC002/ses-01/func/sub-HC002_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC002/ses-01/func/sub-HC002_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "7a8fd2e35478ef581418a560cae91ebbbf0d41d1",
+    "sha256": "045c16d6d0c00f643251719fb677a61d4567a835bca2d7267f7007fcae1af38c"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC003/ses-01/anat/geo_dist/sub-HC003_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC003/ses-01/anat/geo_dist/sub-HC003_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "10f6a6a9df826784f3d1e71fb73f4d8358f69358",
+    "sha256": "c4b4cf651b0cecdac52bde6a5b9bcc0a3df75e3134a80f16671de67078bc5eec"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC003/ses-01/dwi/sub-HC003_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC003/ses-01/dwi/sub-HC003_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "11ff148e6ed11a412814a5461c1c00fc6d1aec8c",
+    "sha256": "2a451f9d596bc366aedb6769dd83cc0a7f8052bac68518c9b9fbee297ac8b90e"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC003/ses-01/func/sub-HC003_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC003/ses-01/func/sub-HC003_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a9840bc6cde2a56729b8e62b9e307f29fd3cdf17",
+    "sha256": "ae2449a761afb0f289906d8c06460eb92d0885f25652fc963f6fab8e57caf0a0"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC004/ses-01/anat/geo_dist/sub-HC004_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC004/ses-01/anat/geo_dist/sub-HC004_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "3f2e100b754da6dc0918b655e2dc0e7ba823d3ff",
+    "sha256": "97647e225a785631f27ab43ce09800e68fab1035da863d5d4627e2cae16eef75"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC004/ses-01/dwi/sub-HC004_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC004/ses-01/dwi/sub-HC004_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "754a19d58f7b091b44738058bf8366bd3936c43f",
+    "sha256": "4d642c693599995b1b50d56bec0351364b1bc3e0bbb3372d487f5f0b76473889"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC004/ses-01/func/sub-HC004_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC004/ses-01/func/sub-HC004_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "7790f92f2f2a1a704d1ebcafefdc6ec7bb4126cb",
+    "sha256": "c0cff33e56dcecaece00a9c2ffa6bf03ba94fc31350d3bc73ccf401bebd39b96"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC005/ses-01/anat/geo_dist/sub-HC005_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC005/ses-01/anat/geo_dist/sub-HC005_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "c90c93c40c6f966bb8a0503dd3a8842d57546b96",
+    "sha256": "5173cefcc619757043e6bc6fa2f650c37b4b3b3fe731ca255c3ac2fbd2a10135"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC005/ses-01/dwi/sub-HC005_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC005/ses-01/dwi/sub-HC005_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "e79213b9e08e8e5de6f2a02daeab15aa148bddc1",
+    "sha256": "bd2affd435ec7d79ef9cce1e2a6310ab4a682c25a78052cba808c6786072cc88"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC005/ses-01/func/sub-HC005_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC005/ses-01/func/sub-HC005_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "e3b64d01d10d1a0e21bcd7dac60c0bf4eaeb8da4",
+    "sha256": "f05b7929f3bac978176d7af6588fc0671b2e078b4d29883a9fa70ab3ef0eaa90"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC006/ses-01/anat/geo_dist/sub-HC006_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC006/ses-01/anat/geo_dist/sub-HC006_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "ad03b5c2a1e6884dee8c19bae8b9825cae8fbb50",
+    "sha256": "bff0b18458586c1b91e365b84ab25fbda85eed2824e37acb47b481a223d6e88f"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC006/ses-01/dwi/sub-HC006_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC006/ses-01/dwi/sub-HC006_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "26ddd654b0bc762db23b2f316ae4a46c07c960d0",
+    "sha256": "5e645727a2860b1b36d7ea95365fa77c6ea3a223a00a6a716f50f3e68b42cf58"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC006/ses-01/func/sub-HC006_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC006/ses-01/func/sub-HC006_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "b92bb3374a92b6b9762164c7b1c501b252a95370",
+    "sha256": "0a574bbcb765b0d88138839b036474ac14ce4e11de3aab6aeec8fdffa47ca613"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC007/ses-01/anat/geo_dist/sub-HC007_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC007/ses-01/anat/geo_dist/sub-HC007_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "dcf19876d7b18e5f0d3f2a4692a060b80ccd01cf",
+    "sha256": "eee777e9e3a02f00761eac0c858bb91e3ab81d3947e56f9ccf55166403cb7bcd"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC007/ses-01/dwi/sub-HC007_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC007/ses-01/dwi/sub-HC007_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "d51e04da050170d7dd95a4f25b0392efc33a7e7a",
+    "sha256": "e184747b8848fd967628a37e81a4d3f03b5ffae362303e7b049ce72a2f91575d"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC007/ses-01/func/sub-HC007_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC007/ses-01/func/sub-HC007_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "7a3426d363ea8e8816d2bd6270e84fa679d0674b",
+    "sha256": "358360093dea3fac94ca84f48933734c78f20591c2a90683318c1ceb1b87f92a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC008/ses-01/anat/geo_dist/sub-HC008_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC008/ses-01/anat/geo_dist/sub-HC008_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "02601db63bf34cf8e5716e50305734d05ec0ef3f",
+    "sha256": "70dfbe767ebf40690c11a659a31da670f6caf07ddcf9556d60482a1366262fcd"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC008/ses-01/dwi/sub-HC008_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC008/ses-01/dwi/sub-HC008_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "d92868adfaa9d70404ef862af11de24366b2a88f",
+    "sha256": "96949174acdfdf2cc910b8e1ca1f9bfed9287e34ed66604376de84eee5811dd5"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC008/ses-01/func/sub-HC008_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC008/ses-01/func/sub-HC008_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "1c8e29a2a0bb8331231a71726d93dfb0d25031d9",
+    "sha256": "0fffb1ba349e3a844c5d4739daf4fba02f88d15878bc27d2be1c5c762e810763"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC009/ses-01/anat/geo_dist/sub-HC009_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC009/ses-01/anat/geo_dist/sub-HC009_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "1e6341683157995c87e58007aeeec9b26347fab6",
+    "sha256": "c38906e1f0c2bae687744f73f8f3bd50d35f7ec4328afc8043ab29f85595f54d"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC009/ses-01/dwi/sub-HC009_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC009/ses-01/dwi/sub-HC009_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "bd4406790aff007ace0063c6f6544cc2e10c40c6",
+    "sha256": "fdac4bba3a0cd1905dfaa807be8127bec297c47a9fffe67572126219d3cac9ba"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC009/ses-01/func/sub-HC009_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC009/ses-01/func/sub-HC009_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "9b90618f34b936553413b50e6adb6c927abc7a6a",
+    "sha256": "60ee92cb6ab9bcf64b85b19d10bc7152349d6caea3b634c825206e848dcb9886"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC010/ses-01/anat/geo_dist/sub-HC010_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC010/ses-01/anat/geo_dist/sub-HC010_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "3453e8f7aab280a4ec51d6064f1ca86d4cd3b781",
+    "sha256": "9c01589a5ce9bc543f2c742fd58a76de515c140f1e77f86248fc05a2911bd4ed"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC010/ses-01/dwi/sub-HC010_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC010/ses-01/dwi/sub-HC010_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "5a9b674e452842ea1ba4b201df06b6a045335a7c",
+    "sha256": "c4b0f32335546b12cb47aa676014e57f070a3d4dc3f382dfcc33f0ae4590c4ad"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC010/ses-01/func/sub-HC010_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC010/ses-01/func/sub-HC010_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "bf2cf5d2e4c9ec4a4e4fe3606aba4bd7d4cd037c",
+    "sha256": "2c627b6a0bcdb82e0c6379491bb62824c473b42f13976421d2e31e396949f594"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC011/ses-01/anat/geo_dist/sub-HC011_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC011/ses-01/anat/geo_dist/sub-HC011_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "bba823f81bc5d9b183931976996b73021707f24b",
+    "sha256": "b7d39e6f4992fad16de86573fef3ae71c72e1403bc1661b17405f8d5b7602b8b"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC011/ses-01/dwi/sub-HC011_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC011/ses-01/dwi/sub-HC011_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "7faba6e50d2514cfd0e431effc0a3af8cb6fcb91",
+    "sha256": "f0bdb40bfcd5d4cdbea7970ec2bf82326785b6d59ae1e55bd8ff9689ed4924e0"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC011/ses-01/func/sub-HC011_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC011/ses-01/func/sub-HC011_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "80c9107563919c7f427cb5f78147f2ea22f0e821",
+    "sha256": "96bd1b52a52b77402ec44630fa064b120bbd6393a013923f0f5ac094db1b40aa"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC012/ses-01/anat/geo_dist/sub-HC012_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC012/ses-01/anat/geo_dist/sub-HC012_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "8f0362269fa7339f11fc296cacdcdda3a6d29577",
+    "sha256": "6721c40c087a2f43cd25de9febc4883b3cf343b14b70be3d47b2a35b54ee48e8"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC012/ses-01/dwi/sub-HC012_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC012/ses-01/dwi/sub-HC012_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a6e684d2d07a1df5a2f1b74310fae95e7e1b2d10",
+    "sha256": "2681eb9e0fdb77685c07bfe4ac7f977f051192d074c2b4347615f8dc7418850a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC012/ses-01/func/sub-HC012_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC012/ses-01/func/sub-HC012_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "acc4b93e1b70e9f3701bc8c84ae960972e6e9dd0",
+    "sha256": "ecd1a8c7a134440aaa3ac308e755553554883a9174b3de72f66ffb9cda8830b7"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC013/ses-01/anat/geo_dist/sub-HC013_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC013/ses-01/anat/geo_dist/sub-HC013_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "8ba3194ee15e2a1dbcde7d028d02053cba6f2612",
+    "sha256": "b7d0d6fc18ce31d89ad2abe724e0006ee56170e7c4897b1c27c5f0eaa5cdc881"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC013/ses-01/dwi/sub-HC013_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC013/ses-01/dwi/sub-HC013_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "10c2c0c0d151ceacc64b1313a45f42cf22224a8a",
+    "sha256": "6b7313909811de68b0c7f2a24527f48751681be7e5609f357344206ed6ca1d30"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC013/ses-01/func/sub-HC013_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC013/ses-01/func/sub-HC013_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "35491a89f9a83b48a5983bc97b5d4c59d2b69dec",
+    "sha256": "32eb152fd05543af72a0f0889ec260e2b791030dba50940a1d2e414f3407211e"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC014/ses-01/anat/geo_dist/sub-HC014_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC014/ses-01/anat/geo_dist/sub-HC014_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "85949ba4ce3f4148013fbec7ed82bc256b059f19",
+    "sha256": "ddd4964496912d15de68b7d69ec32145a4304db5ada12387c1366eead90666f1"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC014/ses-01/dwi/sub-HC014_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC014/ses-01/dwi/sub-HC014_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "234888639d4e5a3875a4eb91a9b8af92b30a146a",
+    "sha256": "ad8fe364261547466df27daafe20d6e86c075c384aaf9d5583afbbe12c9b8c47"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC014/ses-01/func/sub-HC014_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC014/ses-01/func/sub-HC014_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "52ea7e1565c45050a5ecd0894cef9813273cc0dc",
+    "sha256": "fc13f2f5d80904f7463a1051325bb85e5c98d160cb65b57ac9dda15dbcc9f521"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC015/ses-01/anat/geo_dist/sub-HC015_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC015/ses-01/anat/geo_dist/sub-HC015_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "c63aeb313351055e3727620533a73649549f5044",
+    "sha256": "0234e7776ca5c8f044c6780e29e4d856168d5427682b68c9f21545498dd84daa"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC015/ses-01/dwi/sub-HC015_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC015/ses-01/dwi/sub-HC015_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "48eacedf7110e2935bbe57588501fb8328be93b3",
+    "sha256": "84c27cdcc9db1cfdb3c3fe9c885022354c3566d87912e2391c34b52958987b3a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC015/ses-01/func/sub-HC015_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC015/ses-01/func/sub-HC015_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "43f74bffe15c9ded9d7022c9295798ddeb1ecfed",
+    "sha256": "96d5b51b921de532dfe30c70c080e597db3a1bbc1e51dbe35c547f05b529895b"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC016/ses-01/anat/geo_dist/sub-HC016_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC016/ses-01/anat/geo_dist/sub-HC016_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "d485dfe79833aea18f15c372e797147bf885e8cf",
+    "sha256": "41202792ede7ef0cbc3daa75af8aeff6e4cdfc992901e8f49e1ffbaf6e4576bf"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC016/ses-01/dwi/sub-HC016_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC016/ses-01/dwi/sub-HC016_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "9e96701e8bf4a0f1104b2570c697c7b130dcbc16",
+    "sha256": "6ca01d3405ea0cf3dc40b275fc829d0e98b7290c055bf2b62f008f322977b3f9"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC016/ses-01/func/sub-HC016_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC016/ses-01/func/sub-HC016_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "9ee9ef697cdb11a595c2e90f44702128b001ba18",
+    "sha256": "c5dec8fe39a28bd658b4daae5b7dc815953747f51eb57ce813ac6fa5c6b98719"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC017/ses-01/anat/geo_dist/sub-HC017_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC017/ses-01/anat/geo_dist/sub-HC017_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "fcfae6d53d038f7eaf5605fdf6d045f2950cf58d",
+    "sha256": "42fbeb12375e048ff098d264195d49ce93f0d5c91c4d0e0d3b6503fd5f8735cd"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC017/ses-01/dwi/sub-HC017_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC017/ses-01/dwi/sub-HC017_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "0e0bd3c69792a175cfffd2ddf7361dabe279116b",
+    "sha256": "7ed30a54b333d13f843e4619e7995af444d9170fca5602293edd2d9dda3d4ec4"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC017/ses-01/func/sub-HC017_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC017/ses-01/func/sub-HC017_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "8c96662ea24e6436677193c6cef449fa5aae3ab8",
+    "sha256": "890d23cca6e10e78a3ba4b1b7f1b0e532f14d247386f96657c1145fab0a9a1c4"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC018/ses-01/anat/geo_dist/sub-HC018_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC018/ses-01/anat/geo_dist/sub-HC018_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "93c1df699fde833de41919bc11902cc46a7662f3",
+    "sha256": "6f5236c29aa75061ff8b3dff6243206da3a537fb8c9de2e4dd428e29dc0d3e4d"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC018/ses-01/dwi/sub-HC018_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC018/ses-01/dwi/sub-HC018_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a3c035b5bea81bc5691ac70fcaa97f1d5c406c4c",
+    "sha256": "be700687ef89f7f94e3616de42b266d62bf923f85c285046bf6caa3080d81086"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC018/ses-01/func/sub-HC018_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC018/ses-01/func/sub-HC018_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "5c5c803f45c729e38936e85ba7349b463c483f7d",
+    "sha256": "0faf7b7ff0e83fb9a8137565687ec8a41f093a557e0fa7fd34ca0a37e168485a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC019/ses-01/anat/geo_dist/sub-HC019_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC019/ses-01/anat/geo_dist/sub-HC019_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "4d549e5fee9d61543d33b166cdd915f49ff32088",
+    "sha256": "bbc88d9b1d76f5f2aa074172b8c4530ba0ff869a80fcfe66ff75dc95ba6fe2c5"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC019/ses-01/dwi/sub-HC019_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC019/ses-01/dwi/sub-HC019_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "cff9efcdf6b400170c69d13227e28b50e6a59554",
+    "sha256": "b7c7a09b7d2a66e79abcdccf2e9ec353f2b7312c3e7e83df5726d659f05d1ef7"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC019/ses-01/func/sub-HC019_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC019/ses-01/func/sub-HC019_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "3ca568320324cc2d6a5cb281407e49164bbd42cc",
+    "sha256": "82c2974a9e1790e6a5b2c22038596948f677c8ae2be6377e72d2877ac21e3708"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC020/ses-01/anat/geo_dist/sub-HC020_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC020/ses-01/anat/geo_dist/sub-HC020_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "220190187455aad45f7e3649a195c4d8b782c531",
+    "sha256": "afabc52a4767baef23663cc829c21556c50e8dc9612ed60b4f58698988abc985"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC020/ses-01/dwi/sub-HC020_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC020/ses-01/dwi/sub-HC020_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "3d9a92fe79003477a6c7ba8a58d3ecc41e2fefe5",
+    "sha256": "03e1731f7990ef3280acebf503703b8926d63b1e57700151d319061959cc9066"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC020/ses-01/func/sub-HC020_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC020/ses-01/func/sub-HC020_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "3f487196b648b95c62f7d3252151b67e4a554e3e",
+    "sha256": "d4ebb0a32e6f04cfc98df3f078bd2f609d5e14c410417ee56104c74dfbfcf59f"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC021/ses-01/anat/geo_dist/sub-HC021_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC021/ses-01/anat/geo_dist/sub-HC021_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "4826ae7623b09dbe9a4da01172f8f35563046369",
+    "sha256": "6cc2393519fe41ad73f12365444569585a2e4e1d4bbd9dd55ee0e108e16903f3"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC021/ses-01/dwi/sub-HC021_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC021/ses-01/dwi/sub-HC021_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "c97d383c19af7ea8443bbf51817518af747f99df",
+    "sha256": "8ed335306495a5e3500066a72d5c2e5ea2a8c97451691328601dda566a3b407f"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC021/ses-01/func/sub-HC021_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC021/ses-01/func/sub-HC021_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "6c100b9319db0ed27e7d1fcceed2f40d1c08edd7",
+    "sha256": "2b92bf1781174bc61bae94628b4b5aa94b1f9547e9119d991a816606862bc0db"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC022/ses-01/anat/geo_dist/sub-HC022_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC022/ses-01/anat/geo_dist/sub-HC022_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "744d87e453e04e669e46a70bf72f3c3c44922817",
+    "sha256": "06d9bc3821677bd71fadd9d30e5c1547c9bf76d28966756aea6ab0f752556739"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC022/ses-01/dwi/sub-HC022_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC022/ses-01/dwi/sub-HC022_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "77ec17f34b23b2fdab85dd2024855073b50dab49",
+    "sha256": "214bd326801104c23b1b67851b403d50104345b6106f224df5e5e6dc86c6d272"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC022/ses-01/func/sub-HC022_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC022/ses-01/func/sub-HC022_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "4a4cf87d4d1cae3df9434176b795a6b0705f4817",
+    "sha256": "be0e23c652d17c1f4253d3093c2144c93371bba8904ce707ae7ca1e76b0df8da"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC023/ses-01/anat/geo_dist/sub-HC023_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC023/ses-01/anat/geo_dist/sub-HC023_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "6cdde53cbbc9aa4daca906342cf2cf5ba4bbc2b0",
+    "sha256": "78bb21d3e3abb5564b25645e9bcd5a177c4dd44ffd03c6f1f3d3c6da498be32a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC023/ses-01/dwi/sub-HC023_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC023/ses-01/dwi/sub-HC023_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "c945fcfdcc910a635b9cfe060c947293c120ddf1",
+    "sha256": "059acebc02558e4ea05be21bfd3b482c5951e052c3938fa7abd8170f88fe681a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC023/ses-01/func/sub-HC023_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC023/ses-01/func/sub-HC023_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "0eb4fb89b1d6ff25db7be9255bb5d7684d656147",
+    "sha256": "38cf7de6c2e0454996389f70b1fb5023233eada0e6f00735304fb413c0d8a607"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC024/ses-01/anat/geo_dist/sub-HC024_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC024/ses-01/anat/geo_dist/sub-HC024_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "261b2294004220dc7504172f909c469d783f30c7",
+    "sha256": "9a090fabe2992e043db0c67071542019a2c44b0dd211414238ca8e6b1c10113a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC024/ses-01/dwi/sub-HC024_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC024/ses-01/dwi/sub-HC024_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "b484e7ea54946d55499a6889896885d30542534f",
+    "sha256": "12ead3c43e48326a2262bd7ac34f2a5e1ad17ec077fc6aad6bdf34412bff9ca7"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC024/ses-01/func/sub-HC024_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC024/ses-01/func/sub-HC024_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "158c0c1ae75a2c9878a8ad48a72b2db721496b5b",
+    "sha256": "d30b660ae8b74b24b638fb218030cb82b202c9e52f901aaf08967b709a1d7a02"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC025/ses-01/anat/geo_dist/sub-HC025_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC025/ses-01/anat/geo_dist/sub-HC025_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "9c32d2a0ee1d7b005c5b592507c6bc7e39de3e68",
+    "sha256": "2861c1c9be22c6b2a23c79e9b2cef1b9434d7304767f0515c7ee381c90241f9d"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC025/ses-01/dwi/sub-HC025_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC025/ses-01/dwi/sub-HC025_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "5782bc00069e9edda339753bc25ba9457dbfc190",
+    "sha256": "4d113a5e6c0a90d00896cf46f9ca55800b69f6ebc6856dbc204122cf8b8c96de"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC025/ses-01/func/sub-HC025_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC025/ses-01/func/sub-HC025_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "6864d8f9ac14a42bb2fd977a27376a5f9dac59e6",
+    "sha256": "203d85039fb887899a3f4b6e7d847e6b2704fe30a91348a37c155b7c11f76726"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC026/ses-01/anat/geo_dist/sub-HC026_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC026/ses-01/anat/geo_dist/sub-HC026_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "21d2593f7b7a2dcaf1f8a05648434f44f67ac19a",
+    "sha256": "1f6b98f1671a99146ea02fd59634bb74cf95a718ec16ead6b1a70470db552349"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC026/ses-01/dwi/sub-HC026_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC026/ses-01/dwi/sub-HC026_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "fbb93948178b377818117bc61aae304ed7334e4a",
+    "sha256": "3ec2e7e23449dafeafdd78846f431cba77b462e97e4df93aa8b71faa8928736e"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC026/ses-01/func/sub-HC026_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC026/ses-01/func/sub-HC026_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "f4d92785051001b1c773f3f532fd69a8d61f471b",
+    "sha256": "3cc4e86a460e802a063c53027653086c0920f3775bd59b02d4a97226ae3cce6b"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC027/ses-01/anat/geo_dist/sub-HC027_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC027/ses-01/anat/geo_dist/sub-HC027_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "b9ed8744dc74151b533bb19266794a36f797dc26",
+    "sha256": "c4c95820145bd51b1dba8aac3ae701c2979288bd8ddc30cd2df90aef4ad1e773"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC027/ses-01/dwi/sub-HC027_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC027/ses-01/dwi/sub-HC027_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "18cb9507c423aca557a1ebcaa92e3614048df57d",
+    "sha256": "b1de493b1a4e3508b7988d989194f28b4ac56c8c943f77f5780471c39799df46"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC027/ses-01/func/sub-HC027_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC027/ses-01/func/sub-HC027_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a8de5aec241f7e463c32e425ae56296e1d4388ee",
+    "sha256": "92a147c655be3a4da3116a6ab678bf2864356e0da637d9ab856540ab8be109ce"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC028/ses-01/anat/geo_dist/sub-HC028_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC028/ses-01/anat/geo_dist/sub-HC028_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "319ee3ee588fccbd40b943012b735bdd265022b1",
+    "sha256": "7279ad9fba396b2a3d78bb78ee0d8eb5df26450c244f9245a8ac284d0cf694b6"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC028/ses-01/dwi/sub-HC028_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC028/ses-01/dwi/sub-HC028_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "aa3918b3139a372261b218e99ba79d5ddb1eb226",
+    "sha256": "d6d1fbe61e95adfbd0fae00a58a3d870e1619533998892f4f5c28b8027268bf8"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC028/ses-01/func/sub-HC028_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC028/ses-01/func/sub-HC028_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "63f0a42f0b2a987705cf12c8db2bb9f2a5d34174",
+    "sha256": "7f7feef2b05d7a662e99d6d5b015d22f3bfd050e339beafb0ea708c18880fbcf"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC029/ses-01/anat/geo_dist/sub-HC029_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC029/ses-01/anat/geo_dist/sub-HC029_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "2e1c4906f2829d9ea744515b3a4fac4b4e6e4fdf",
+    "sha256": "5478fc5f680ea971b034ceeb26f17ffee3756d792c95d6a7c801ead2ec6887f0"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC029/ses-01/dwi/sub-HC029_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC029/ses-01/dwi/sub-HC029_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "49f5dab9dec479e139d006ce7c9fb06459c86646",
+    "sha256": "79ea124d6d05780d55f691f02f36044be8a2b8f17fb7a77ce488871c3006b841"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC029/ses-01/func/sub-HC029_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC029/ses-01/func/sub-HC029_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "309b6dcbb522bd8fb3d19d8ada9e728eac62b1f4",
+    "sha256": "32aaf0680af7728b59288c93847b23adf32b4bcb2dad02b1a3ea6558e1230354"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC030/ses-01/anat/geo_dist/sub-HC030_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC030/ses-01/anat/geo_dist/sub-HC030_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "29b0f708e7a2cfc915543646609f97ef570de980",
+    "sha256": "648bb85205de00eba62fcea8a1f2f94520b5f3c493e7c8e86e0ef4640146caa8"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC030/ses-01/dwi/sub-HC030_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC030/ses-01/dwi/sub-HC030_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "2fc0f0581a98f614704a084de52e9a2b34a8e379",
+    "sha256": "b4c00ba4e17d7c9f22733281d6fc98f5bf75c1e79b0b90807815dce3e894fbe6"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC030/ses-01/func/sub-HC030_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC030/ses-01/func/sub-HC030_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "b974fa24072a7cda3fd6997ea5dbe9f24cdd7188",
+    "sha256": "0d165f30c613454a87ebf04ca97b1158654d68be5ee88da3d77a0431afb51c07"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC031/ses-01/anat/geo_dist/sub-HC031_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC031/ses-01/anat/geo_dist/sub-HC031_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "2a0a51bc7d9b7bfbb34a7be9a035c96dacd9075a",
+    "sha256": "6bcff6a3f8b57eb5ac853bea34af810b70cc053da5917ed2289898f079db3060"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC031/ses-01/dwi/sub-HC031_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC031/ses-01/dwi/sub-HC031_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "d3d794d0e0e2d9e7ab39dd3fc02f5da18eed23c1",
+    "sha256": "43adf0cc5095a2da8d0af309d8544158920d4d7ecc368b7738eb153b374376c9"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC031/ses-01/func/sub-HC031_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC031/ses-01/func/sub-HC031_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "4bc98fb8deb5d92aff65a3013485364d5ad5f0f9",
+    "sha256": "91ab0ab02defcc4b1e9f03ee6ceca4147f908ec10be0cf79a9488f15aeea7e08"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC032/ses-01/anat/geo_dist/sub-HC032_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC032/ses-01/anat/geo_dist/sub-HC032_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "eb1bbe64a95a1bb6ed8270ca95289a3ed760662b",
+    "sha256": "181591481d6b8d12419bc7bc065849a4cc1feed959589e635dd5e9c38e377870"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC032/ses-01/dwi/sub-HC032_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC032/ses-01/dwi/sub-HC032_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "b53a07d70a0bfcb2644186ab5416bc5a4713667b",
+    "sha256": "f4e632cb5c52a1f1e813a39429fb55c113ecd23298fd3fc717f478f1bbd76681"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC032/ses-01/func/sub-HC032_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC032/ses-01/func/sub-HC032_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "2ea5fdf986264daf89c24ed4f826fa5d162e5071",
+    "sha256": "51b2c76e00a13086f3b1c2dec637f9f391099b23e6cbff65b03508c0893f493e"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC033/ses-01/anat/geo_dist/sub-HC033_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC033/ses-01/anat/geo_dist/sub-HC033_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a9f99e9931fe2af78326c309462901481328d1b9",
+    "sha256": "39e222c1ca768109170bcb54d880ab0e8e27103d2ec9f61bd09eda5d9b7398f9"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC033/ses-01/dwi/sub-HC033_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC033/ses-01/dwi/sub-HC033_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "56f741f76228c30ab13aacae8325c6441b3d49c2",
+    "sha256": "d299c5eb56789200214c27484f5e72a782a07969b5556b760459948cf7471073"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC033/ses-01/func/sub-HC033_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC033/ses-01/func/sub-HC033_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "adce093444b2cb4d0591d1730caa3ff39036903a",
+    "sha256": "91d7fc43ba9a0d860f2567a33384c33ddc26520588edaf79089dd224c3ab69c2"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC034/ses-01/anat/geo_dist/sub-HC034_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC034/ses-01/anat/geo_dist/sub-HC034_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "82c107409d3163f2a5c315c8399bc9b8aa663535",
+    "sha256": "b6d915974bbf8a77ac41c465b243c5b859633f7b5957ea06dd6db9b1d69d7fb8"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC034/ses-01/dwi/sub-HC034_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC034/ses-01/dwi/sub-HC034_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "66cdd8f8d1035766793457b43e5a5184e81fbcc7",
+    "sha256": "c007fa55f1b85886d0fb73f61d52a71b934f44985816b7ad9f6c9ee342c84e2f"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC034/ses-01/func/sub-HC034_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC034/ses-01/func/sub-HC034_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "f7193eebefa1e043890db926bf7a959196255735",
+    "sha256": "d90bc332bd014a3b4e0cf09d3126655f02d52c0921d42c6cf63830c20c4bd723"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC035/ses-01/anat/geo_dist/sub-HC035_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC035/ses-01/anat/geo_dist/sub-HC035_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "4a2cb4c9109bc6d473ff102e60f63d4c9f636f1d",
+    "sha256": "d90076d826920b42cd2926958ebbec48ad7ba06edf904c18dd7c83804cea7c32"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC035/ses-01/dwi/sub-HC035_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC035/ses-01/dwi/sub-HC035_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "3e7b50654259d847e88745daa87fb63c2d01276f",
+    "sha256": "507d2afb049b06d314a0184be7dc7a6b024e63bb673ebaa0a7c4422d0f9d0e99"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC035/ses-01/func/sub-HC035_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC035/ses-01/func/sub-HC035_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "ea77da623ff4ea186230cf5060957780fcf1ced0",
+    "sha256": "e4a6f6ae2e2697f7d3978c5ba85b0e2e625c0e838fa9e912b26fa00e87aab92a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC036/ses-01/anat/geo_dist/sub-HC036_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC036/ses-01/anat/geo_dist/sub-HC036_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "113fa85ce40223c05e8d0d860dce5551ff11f5a1",
+    "sha256": "0025b85043de8a171ef5609eb147862d5f1782be9294910efbb1d1449fbfa1e6"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC036/ses-01/dwi/sub-HC036_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC036/ses-01/dwi/sub-HC036_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "dd078142d35e277b31c70798c965c744e3bd14a5",
+    "sha256": "0f5106f5bd30585f1a3073b927c2a81dd4a61da22604c748d62313cdf7f93c17"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC036/ses-01/func/sub-HC036_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC036/ses-01/func/sub-HC036_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "6d60dbe22ba2b4bada44ea8061e93a1e27b34ca2",
+    "sha256": "a1b2436bb0787d7c3ca3b97c139c14041b809c6acbd7e68fdfc58bc4e1afa1dd"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC037/ses-01/anat/geo_dist/sub-HC037_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC037/ses-01/anat/geo_dist/sub-HC037_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a50b38f05917697e8cee7e836c7c2bb8577282e1",
+    "sha256": "066bac3db5086973682d135e8b3679cd89850d6ce0f947e162d0719901c2aee5"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC037/ses-01/dwi/sub-HC037_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC037/ses-01/dwi/sub-HC037_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "16ab3a7657b0afc8f9c79b45480215f64a3b353f",
+    "sha256": "a565eecc8d24ae9f78e7ea4b64df339652902e36f9feae1444c8eaefa46fa253"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC037/ses-01/func/sub-HC037_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC037/ses-01/func/sub-HC037_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "20fe0823a60de4ecc79d070969541ef5ff2639fa",
+    "sha256": "964794f019ea7322d723bf78bb0ede0c4e20c4f3ad57800bad81799dccc3d47e"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC038/ses-01/anat/geo_dist/sub-HC038_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC038/ses-01/anat/geo_dist/sub-HC038_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "be15d321bb90a309b8658697bed7436bcf65c20d",
+    "sha256": "001fa2f6ff0e6a6004133a8e434d307eeb0e7b956733f0f0a809c941f3234935"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC038/ses-01/dwi/sub-HC038_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC038/ses-01/dwi/sub-HC038_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "8999328831d4eb5b7f419954f480fa22257c5d7a",
+    "sha256": "8907da6a2fc7ce20929bb6711a16893934c58e7f32dcbf160b023cc747882938"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC038/ses-01/func/sub-HC038_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC038/ses-01/func/sub-HC038_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "91860dd9aa2f76d8127fffc54b8ad158b83518bf",
+    "sha256": "0933e3ac86ae7b2eea1e006fe090e97366ac9f5e5e220ece5c6ee488daaadf3f"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC039/ses-01/anat/geo_dist/sub-HC039_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC039/ses-01/anat/geo_dist/sub-HC039_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "2c66c9ecacac887eb2d4e64147155ccd32100097",
+    "sha256": "58635b0e855d4b03d3912f68228d052c6d1bc0b055fbecb015c5339b5801f400"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC039/ses-01/dwi/sub-HC039_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC039/ses-01/dwi/sub-HC039_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a07eb6e6d42c414c517bd47d8eaaf280dc42a6da",
+    "sha256": "892460449f6510b4ad1e0e3d5843ccb75e663848194c99e45ee4588c50db6131"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC039/ses-01/func/sub-HC039_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC039/ses-01/func/sub-HC039_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "c8a523281794eb6a7d39ab04c1e5b5d289dce41a",
+    "sha256": "7fffc1fe44a3b617999ed8e78407f4e462a5dc38f93cef75eb47869ebb47171c"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC040/ses-01/anat/geo_dist/sub-HC040_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC040/ses-01/anat/geo_dist/sub-HC040_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "38966a7a9dfca3cf150eb2940cd7ca9210765c0d",
+    "sha256": "ba25701eaf32ae347be10eea382cd893045a1046f0fbd9ab3ae645b89395dda0"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC040/ses-01/dwi/sub-HC040_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC040/ses-01/dwi/sub-HC040_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "2623009ad1c1c3c6d07cc3912862eaa38f89684f",
+    "sha256": "6cdd864ad42c2b4fccb4b5db3b190f3cc64cd722d3662b00049344fb21b98398"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC040/ses-01/func/sub-HC040_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC040/ses-01/func/sub-HC040_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "807a875e0a28aa39af5390e73d8d5762d8007336",
+    "sha256": "0c9f9193aec8e161b6cecdbea75b9a1fde191800e3dea185919bd31d54dbd52f"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC041/ses-01/anat/geo_dist/sub-HC041_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC041/ses-01/anat/geo_dist/sub-HC041_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "7a2e97a81746fa12ca69171fbbb6c24d76fcf7c8",
+    "sha256": "7feec3b36631d0ff936df77c4ec2d5ec336c6e93aa7adb07770c9491532e9495"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC041/ses-01/dwi/sub-HC041_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC041/ses-01/dwi/sub-HC041_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "7a1d491de167d43eae41e409a1fe63c8861a184d",
+    "sha256": "7c88b664b2bbe69df98b11acebb186d2b54952dcac0ed52234e9eecc270c1cb6"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC041/ses-01/func/sub-HC041_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC041/ses-01/func/sub-HC041_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "c34b676c772cf8d45eefd124fe3d46243d66f55e",
+    "sha256": "d3f4cdd126255901bcb8b50f7404de410207a5d6f769374469448f5ed377c243"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC042/ses-01/anat/geo_dist/sub-HC042_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC042/ses-01/anat/geo_dist/sub-HC042_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "0c52f4c7211938e8042980936da47f2f631c254c",
+    "sha256": "9c3d8a7dd79f4469c670907136555fd263b24c5237ed1ea1335d01c3bf514053"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC042/ses-01/dwi/sub-HC042_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC042/ses-01/dwi/sub-HC042_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "ddb63a3006fec9f64cb993488c0c46052f1ef3ee",
+    "sha256": "2894db9a01acdcab1585c191455c66bf3b09c8368702b2de31af21f4fd604de7"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC042/ses-01/func/sub-HC042_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC042/ses-01/func/sub-HC042_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "177ece87e929366a6509c990a4ba674b08f5035d",
+    "sha256": "e7f9860cb55a0925493a18824b38b3b9d19ec786eaef75184ca6a0c307aff82b"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC043/ses-01/anat/geo_dist/sub-HC043_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC043/ses-01/anat/geo_dist/sub-HC043_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a35a6e764a7ca5f62368ed91a1d6d6c2ca99fbb7",
+    "sha256": "c4d410249c36077b0c330b101774c735173f3c9eb88a6678c70c2152a3928286"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC043/ses-01/dwi/sub-HC043_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC043/ses-01/dwi/sub-HC043_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "e664832dcfa18db1919082c1b8fdb045420d73a7",
+    "sha256": "c500fa1077b567d9dbfb6a57d9da419af57077077cf5bd75a1b1a65cedd22355"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC043/ses-01/func/sub-HC043_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC043/ses-01/func/sub-HC043_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "6f58ecf4caa21fef0c9f543a2401169e6bce6c71",
+    "sha256": "97594de4480e7c118dd80bf758d6fa2f2199b10982ee0390d122b12a882cd0ed"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC044/ses-01/anat/geo_dist/sub-HC044_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC044/ses-01/anat/geo_dist/sub-HC044_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "48422e1becf96fc01b7fc4209bc969cf868f7d2d",
+    "sha256": "e010147073c8744b20e4d66491ffa876648515387d505de1df189bb711aeb2c8"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC044/ses-01/dwi/sub-HC044_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC044/ses-01/dwi/sub-HC044_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "2e0704ea220ffd4c2c0ae2bf8dffe67e690f407b",
+    "sha256": "27caf3580294214d57197a9d6f825b325f6bc27ffabca959793e0d1f4ec89efe"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC044/ses-01/func/sub-HC044_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC044/ses-01/func/sub-HC044_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "df28888b283d9d7c9c3474b4ea41d8c88b7d1c1d",
+    "sha256": "59bff209c6a09fb5461714d218e9436051fb98c5e6170112768df76080eb54fb"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC045/ses-01/anat/geo_dist/sub-HC045_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC045/ses-01/anat/geo_dist/sub-HC045_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "85e410eec1b6873b7c77d3ed5114e7711d27eb13",
+    "sha256": "20a5244d2a35ae75c8a8a1bab4a5bfc367e180d3b92aeae8905f9407abff9898"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC045/ses-01/dwi/sub-HC045_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC045/ses-01/dwi/sub-HC045_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "98ea371013e695e5e48450eae997f62c74f35071",
+    "sha256": "54d131dc946d14fac27d26e5a5e1dd53b1249cc320bacde269bc081d12f56a13"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC045/ses-01/func/sub-HC045_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC045/ses-01/func/sub-HC045_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "985bb4be298bf8c3959e085ff120626cb7b51562",
+    "sha256": "c4e5b80144308ae4e495a2afdd9cdecf31ae79b0861fa693d1399d96c3f437b6"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC046/ses-01/anat/geo_dist/sub-HC046_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC046/ses-01/anat/geo_dist/sub-HC046_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "0eeb2824d5c7f58315d614e239d9b5566c3a399e",
+    "sha256": "b3a4ac4d8b5e35547894b4fe21d0e0fc36d6663c322d38e5a4fd62ffd04e8676"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC046/ses-01/dwi/sub-HC046_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC046/ses-01/dwi/sub-HC046_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "e60f5216d6e20b4629cf1e7cb3bbc0b7c1f5f556",
+    "sha256": "2dd5ae40c70335c9741924567f5f60b0a4d033df6dd003ec6c48e202af9e4589"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC046/ses-01/func/sub-HC046_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC046/ses-01/func/sub-HC046_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "549c28f0df3792fc262e7f9edd97589fc720e274",
+    "sha256": "fe3c541ea7438dda59abbc95a760a279ef1934d159510ebdb80b1be3bbf7d5ad"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC047/ses-01/anat/geo_dist/sub-HC047_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC047/ses-01/anat/geo_dist/sub-HC047_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a7c23090e34128a22cf1aac8be9a4bc0ad81baea",
+    "sha256": "d0ec48f1ccac16b295fe11c3687f6dfd946ceb843df27ecfb3279ce2b42b7a9a"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC047/ses-01/dwi/sub-HC047_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC047/ses-01/dwi/sub-HC047_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "e6d8eaa5e91fe41738741f93906acf7262e265f0",
+    "sha256": "3d8e7e06bd2e31c8eea83df7bce0ee68113cf81838066edbe20c63159f94a2a8"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC047/ses-01/func/sub-HC047_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC047/ses-01/func/sub-HC047_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "07dfcf1fd244796b516560e7f031584a297599e0",
+    "sha256": "7d64605eb8f5636de9b266e9b31cee5b8eae543994fc2001f1aa70cf1075832f"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC048/ses-01/anat/geo_dist/sub-HC048_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC048/ses-01/anat/geo_dist/sub-HC048_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a4da1d2c8e0cdd4c9d1bf980dc5af95afefbbb0f",
+    "sha256": "3197832a544acd73827a739ec72fb1f3ce0dcde573426297cbf7f822295f4191"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC048/ses-01/dwi/sub-HC048_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC048/ses-01/dwi/sub-HC048_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "2fc1be40b16787ff679bef388b3a5f58fa774feb",
+    "sha256": "13e55b177a027f83ff50471d8ce07f43c3775100fbbb08f476fcde3e5e6718f6"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC048/ses-01/func/sub-HC048_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC048/ses-01/func/sub-HC048_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "f92b335ac768810385b214ea9f647b2c03e09468",
+    "sha256": "ea45650bec7827d4b7bb9c2ea9e23e7366f7d84bf9f2e82b6004c246cb401e38"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC049/ses-01/anat/geo_dist/sub-HC049_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC049/ses-01/anat/geo_dist/sub-HC049_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "d69727f485f83145246fd6656cba12232773013c",
+    "sha256": "e5a2548d25589f62958f9b6c9671b78b7f978945962fceb0b99e294961c049e1"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC049/ses-01/dwi/sub-HC049_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC049/ses-01/dwi/sub-HC049_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "baab92dee2b651e3ccb05982c14c0f1388e59dd2",
+    "sha256": "6d752a11323f3ef96626feb2913a9349cf77dfb7635aefb747da402df8ead756"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC049/ses-01/func/sub-HC049_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC049/ses-01/func/sub-HC049_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "6b32fb8ac5e44bd5b58545cd74c5c4e8a36b5332",
+    "sha256": "ee2d8b5f21db5a5ea9eb3b55db3a914030832d088b32b50aaff26c50e3d2aa26"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC050/ses-01/anat/geo_dist/sub-HC050_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC050/ses-01/anat/geo_dist/sub-HC050_ses-01_space-fsnative_atlas-glasser360_desc-gd.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "bc688b04bf7e6998e9d9043d95172cc46d5969df",
+    "sha256": "626c5a661d6c7a4170de732ff024c389b8a03e5e42f4ef9bf77825127b9b111d"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC050/ses-01/dwi/sub-HC050_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC050/ses-01/dwi/sub-HC050_ses-01_space-dwinative_atlas-glasser360_desc-sc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "a28cc5a3a254d0a90a9f0c98dbff5da00cc234c6",
+    "sha256": "791e258653a5005d4a24750b332f6ebc45afa3b8656d5d16a881f5c29ed95ec1"
+  },
+  {
+    "url": "https://sftp.conp.ca/users/MICA/MICs_release/derivatives/micapipe/sub-HC050/ses-01/func/sub-HC050_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "path": "data/external/mica/MICs_release/derivatives/micapipe/sub-HC050/ses-01/func/sub-HC050_ses-01_space-fsnative_atlas-glasser360_desc-fc.txt",
+    "tree_commit": "64158cf7e32318170c05b63fde74b1191302671e",
+    "pointer_blob_sha1": "5a474536771096c8edcfe3880e708585b9259114",
+    "sha256": "0aaa175f2a7b6be4fd4b287e01bc5b5bb94d52c8a35d771122d3207064befa65"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MICA-MNI/micapipe/4227ee660f216387df4310088dde026d1278dd8e/parcellations/lut/lut_glasser-360_mics.csv",
+    "path": "data/external/mica/parcellations/lut/lut_glasser-360_mics.csv",
+    "tree_commit": "4227ee660f216387df4310088dde026d1278dd8e",
+    "sha256": "1b49d2706a82bdb2170caf4174c11fc356dd2a1582ff3e8ed755c5453bcbf56e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MICA-MNI/micapipe/4227ee660f216387df4310088dde026d1278dd8e/parcellations/lut/README.md",
+    "path": "data/external/mica/parcellations/lut/README.md",
+    "tree_commit": "4227ee660f216387df4310088dde026d1278dd8e",
+    "sha256": "2bcc8d0a4306049cdf06054a2a2036a97da028efa3a0c6205c4d7eaa5c728db9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MICA-MNI/micapipe/4227ee660f216387df4310088dde026d1278dd8e/surfaces/fsLR-32k.L.midthickness.surf.gii",
+    "path": "data/external/mica/surfaces/fsLR-32k.L.midthickness.surf.gii",
+    "tree_commit": "4227ee660f216387df4310088dde026d1278dd8e",
+    "sha256": "68ad5cb11ef78c3784fb8096719c44525efe7e7a7539869748aea30e9d9f73d8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MICA-MNI/micapipe/4227ee660f216387df4310088dde026d1278dd8e/surfaces/fsLR-32k.R.midthickness.surf.gii",
+    "path": "data/external/mica/surfaces/fsLR-32k.R.midthickness.surf.gii",
+    "tree_commit": "4227ee660f216387df4310088dde026d1278dd8e",
+    "sha256": "7957dee081c37af178117664a2b730f627e587a123cd73143b86fa0f14127ef0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MICA-MNI/micapipe/4227ee660f216387df4310088dde026d1278dd8e/parcellations/glasser-360_conte69_lh.label.gii",
+    "path": "data/external/mica/parcellations/glasser-360_conte69_lh.label.gii",
+    "tree_commit": "4227ee660f216387df4310088dde026d1278dd8e",
+    "sha256": "1a255511d036b6f76eacdfe5bfdea332a66948406b2650333d900b79c07ecc2d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MICA-MNI/micapipe/4227ee660f216387df4310088dde026d1278dd8e/parcellations/glasser-360_conte69_rh.label.gii",
+    "path": "data/external/mica/parcellations/glasser-360_conte69_rh.label.gii",
+    "tree_commit": "4227ee660f216387df4310088dde026d1278dd8e",
+    "sha256": "44a1bf2791373c968a00790b852ea4c4521b4a507be9675244ad18bfade72295"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "observed_rank2_pca_cv_gain": 0.15978704279849898,
+  "rank_selected": false,
+  "interpretation": "Fixed rank 2 diagnostic only; no perturbational dimension inferred",
+  "null_repetitions": 19,
+  "spatial_scale_mm": 30,
+  "degree_null_swaps": 5000,
+  "degree_null_limitation": "Preserves binary degree only; 5000 swaps may not fully mix dense connectome; no strength/distance matching",
+  "tail_fractions": {
+    "missingness_preserving": 0.05,
+    "distance_matched": 0.05,
+    "spatially_smooth": 1.0,
+    "matched_rank_random": 1.0,
+    "degree_preserving_connectome": 0.05
+  }
+}

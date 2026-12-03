@@ -1,0 +1,37 @@
+method,fold,rank,test_mse,n_test,converged,optimizer_message,scope
+matrix_completion,0,0,0.010661740811929851,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,0,1,0.009697611965823895,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,0,2,0.008420806374356646,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,0,3,0.008590381899948372,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,0,0,0.010661740811929851,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,0,1,0.010915246117394218,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,0,2,0.012573695250374746,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,0,3,0.009116910109684923,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,0,0,0.010661740811929851,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,0,1,0.012139394879769737,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,0,2,0.009603183457759736,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,0,3,0.009157261091181687,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,1,0,0.010478599702432066,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,1,1,0.01130741251906745,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,1,2,0.010286320927571183,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,1,3,0.016605887339912462,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,1,0,0.010478599702432066,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,1,1,0.013373870912905672,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,1,2,0.012646833922582952,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,1,3,0.011493796772515252,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,1,0,0.010478599702432066,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,1,1,0.009300940605405369,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,1,2,0.010713618359735302,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,1,3,0.014474669196973641,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,2,0,0.009067299225547611,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,2,1,0.010734258072833383,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,2,2,0.00906977886967688,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+matrix_completion,2,3,0.011282305757641858,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,2,0,0.009067299225547611,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,2,1,0.013762497679916422,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,2,2,0.03267114464832546,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+weighted_pca,2,3,0.03351500639982538,254,True,fixed 60 ALS iterations,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,2,0,0.009067299225547611,254,True,mean,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,2,1,0.008691041518508398,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,2,2,0.009689831808222726,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
+ppca,2,3,0.010800874641495999,254,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,CV0 LPFC edge reconstruction only; rank curve not independent dimensionality estimate
